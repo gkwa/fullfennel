@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/go-git/go-git/v5 v5.19.5
 	github.com/labstack/echo/v4 v4.16.6
-	github.com/labstack/echo/v5 v5.4.7
+	github.com/labstack/echo/v5 v5.5.0
 	github.com/magefile/mage v1.17.2
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
